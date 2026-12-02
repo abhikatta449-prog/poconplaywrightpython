@@ -1,2 +1,2 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Mon Nov 30 23:02:31 UTC 2026","Mon Nov 30 23:02:37 UTC 2026","5749","tests","test_login","","","","test_valid_login[chromium]",""
+"passed","Wed Dec 02 07:28:04 UTC 2026","Wed Dec 02 07:28:09 UTC 2026","5860","tests","test_login","","","","test_valid_login[chromium]",""
